@@ -156,6 +156,6 @@ var q = new URLSearchParams(location.search).get('open');
 if (q) q.split(',').forEach(function(id){ var e=document.getElementById(id); if(e){ e.classList.add('open','instant'); document.querySelector('[aria-controls=' + id + '-body]').setAttribute('aria-expanded','true'); }});
 if (new URLSearchParams(location.search).get('hover')) document.getElementById(new URLSearchParams(location.search).get('hover')).classList.add('hov');
 </script>
-<script defer src="analytics.js?v=1" data-endpoint="https://personal-site-metrics.i3l-anonymous.workers.dev/collect"></script>
+<script defer src="analytics.js?v=2" data-endpoint="https://personal-site-metrics.christopheraluey.workers.dev/collect"></script>
 </body>
 </html>

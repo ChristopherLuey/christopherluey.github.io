@@ -21,7 +21,7 @@
   }
   const params = new URLSearchParams(location.search);
   const optedOut = navigator.doNotTrack === '1' || navigator.globalPrivacyControl || params.get('analytics') === 'off';
-  const allowedOrigins = ['https://christopherluey.github.io', 'http://100.83.140.110:8000', 'http://localhost:8000', 'http://127.0.0.1:8000', 'http://christopherluey.taila17f6f.ts.net:8000'];
+  const allowedOrigins = ['https://christopherluey.github.io', 'https://luey.us', 'https://www.luey.us', 'http://100.83.140.110:8000', 'http://localhost:8000', 'http://127.0.0.1:8000', 'http://christopherluey.taila17f6f.ts.net:8000'];
   const uuid = () => {
     if (crypto.randomUUID) return crypto.randomUUID();
     // randomUUID requires HTTPS; getRandomValues also works on the Tailscale HTTP preview.
