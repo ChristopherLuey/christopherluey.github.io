@@ -115,7 +115,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outlin
 .workshop-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 3px 16px; margin: 0 0 8px; font-size: .8125rem; }
 .workshop-heading b { font-weight: 600; }
 .workshop-heading > span { color: var(--muted); font-size: .75rem; }
-.workshop-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.workshop-list { list-style: none; margin: 0; margin-inline-start: 1rem; padding: 0; border-top: 1px solid var(--line); }
 .workshop-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 3px 24px; margin: 0; padding: 9px 0; }
 .workshop-list li + li { border-top: 1px solid var(--line); }
 .workshop-list a { min-width: 0; overflow-wrap: anywhere; text-decoration-color: #bda28c; }
@@ -126,6 +126,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outlin
 .workshop-notes strong + span::before { content: '\00b7'; margin-inline-end: 8px; }
 @media (max-width: 700px) {
   .workshop-recognition { margin-inline-start: .5rem; }
+  .workshop-list { margin-inline-start: .5rem; }
   .workshop-heading { display: block; }
   .workshop-heading > span { display: block; margin-top: 2px; }
   .workshop-list li { grid-template-columns: minmax(0, 1fr); }
