@@ -112,9 +112,12 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outlin
 
 /* Full workshop titles form a compact list within the publication. */
 .workshop-recognition { max-width: 56rem; margin: -6px 0 20px; margin-inline-start: 1rem; font-size: .875rem; line-height: 1.5; }
-.workshop-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 3px 16px; margin: 0 0 8px; font-size: .8125rem; }
+.workshop-heading { cursor: pointer; color: var(--accent); margin: 0; padding: 3px 0; font-size: .8125rem; }
+.workshop-heading:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.workshop-heading-content { display: inline-flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 3px 16px; width: calc(100% - 1rem); vertical-align: top; }
+.workshop-recognition[open] > .workshop-heading { margin-bottom: 8px; }
 .workshop-heading b { font-weight: 600; }
-.workshop-heading > span { color: var(--muted); font-size: .75rem; }
+.workshop-heading-content > span { color: var(--muted); font-size: .75rem; }
 .workshop-list { list-style: none; margin: 0; margin-inline-start: 1rem; padding: 0; border-top: 1px solid var(--line); }
 .workshop-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 3px 24px; margin: 0; padding: 9px 0; }
 .workshop-list li + li { border-top: 1px solid var(--line); }
@@ -127,8 +130,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outlin
 @media (max-width: 700px) {
   .workshop-recognition { margin-inline-start: .5rem; }
   .workshop-list { margin-inline-start: .5rem; }
-  .workshop-heading { display: block; }
-  .workshop-heading > span { display: block; margin-top: 2px; }
+  .workshop-heading-content { display: inline-block; }
+  .workshop-heading-content > span { display: block; margin-top: 2px; }
   .workshop-list li { grid-template-columns: minmax(0, 1fr); }
   .workshop-notes { justify-content: flex-start; text-align: left; }
 }
